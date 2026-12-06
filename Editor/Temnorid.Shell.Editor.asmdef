@@ -1,0 +1,14 @@
+{
+  "name": "Temnorid.Shell.Editor",
+  "rootNamespace": "Temnorid.Shell.Editor",
+  "references": ["ITKamianets.Engine.Shell.Editor"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

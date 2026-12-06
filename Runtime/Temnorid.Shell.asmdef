@@ -1,0 +1,14 @@
+{
+  "name": "Temnorid.Shell",
+  "rootNamespace": "Temnorid.Shell",
+  "references": ["ITKamianets.Engine.Core", "ITKamianets.Engine.Account", "ITKamianets.Engine.Shell"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Newtonsoft.Json.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
